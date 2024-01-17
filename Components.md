@@ -1,9 +1,7 @@
-# Components
+# BCDataGrid
 
-## BCDataGrid
+# Role
 
-## Role
+# Modal
 
-## Modal
-
-## BCButton
+# BCButton
