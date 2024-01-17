@@ -1,10 +1,8 @@
-# Code Guidelines and Conventions
+# General
 
-## General
+# Frontend
 
-## Frontend
-
-### Directory structure
+## Directory structure
 Generally all working files are in the `./frontend/src` directory. e2e tests and config files are in the `./frontend` directory.
 The `src` directory is separated into categories and should be adhered to to provide easy access to the necessary files.
 ```bash
@@ -87,7 +85,7 @@ note that `index.js` is used as an entry point. This avoids writing imports like
 export {ExampleComponent} from './exampleComponent`
 ```
 
-### Libraries and their docs
+## Libraries and their docs
 * [Zustand](https://docs.pmnd.rs/zustand/getting-started/introduction) - Application state management
 * [React Query](https://tanstack.com/query/v5/docs/react/overview) - Data fetching/syncing
 * [React Hook Form](https://react-hook-form.com/docs) - Forms
@@ -95,4 +93,4 @@ export {ExampleComponent} from './exampleComponent`
 * [Material UI](https://mui.com/material-ui/getting-started/) - React theming & component library
 
 
-## Backend
+# Backend
