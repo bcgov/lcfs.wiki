@@ -1,0 +1,1 @@
+All endpoints can be accessed at http://localhost:3000/docs while running the application. You will need to login with your IDIR credentials
